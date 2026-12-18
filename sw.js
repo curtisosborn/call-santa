@@ -1,4 +1,4 @@
-const CACHE = "call-santa-v3";
+const CACHE = "call-santa-v4";
 const BASE = self.location.pathname.replace(/sw\.js$/, "");
 const SHELL = [BASE, `${BASE}index.html`, `${BASE}manifest.json`, `${BASE}icon.svg`, `${BASE}icon-192.png`, `${BASE}icon-512.png`];
 
